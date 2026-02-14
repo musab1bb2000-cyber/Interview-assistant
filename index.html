@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Client-Side AI Interview Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+</head>
+<body>
+
+<h2>🎤 Voice Interview Assistant</h2>
+
+<textarea id="conversation" placeholder="Conversation text..."></textarea>
+
+<div class="controls">
+  <button id="start">Start Live Summary</button>
+</div>
+
+<h3>🧠 Live Summary</h3>
+<div id="summary">Waiting...</div>
+
+<h3>📊 Metrics</h3>
+<div id="metrics"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
